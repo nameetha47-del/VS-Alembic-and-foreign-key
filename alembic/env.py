@@ -2,10 +2,17 @@ from logging.config import fileConfig
 
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
+<<<<<<< HEAD
 from app.database import Base
 from app.models import User
 from alembic import context
 from app.models import Base
+=======
+
+from alembic import context
+from app.database import Base
+from app import models
+>>>>>>> 05ec1abe8fddd9e08e7f7be251bffabeea46bbfb
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
 config = context.config

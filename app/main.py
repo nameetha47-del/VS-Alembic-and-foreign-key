@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 from fastapi import FastAPI, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
@@ -51,3 +52,12 @@ def protected(
     current_user: models.User = Depends(auth.get_current_user)
 ):
     return {"message": f"Hello {current_user.email}"}
+=======
+from fastapi import FastAPI
+from app.routers import bank, account
+
+app = FastAPI(title="Bank Account System")
+
+app.include_router(bank.router)
+app.include_router(account.router)
+>>>>>>> 05ec1abe8fddd9e08e7f7be251bffabeea46bbfb
